@@ -97,9 +97,5 @@ NodeMCU ───(Serial/UART)───────────────►�
 ## 👥 Geliştiriciler
 
 - [Muhammed Taha Duran](https://github.com/Tahadn0)
-- [Selin](https://github.com/Selin2727)
+- [Halime Selin Şahin](https://github.com/Selin2727)
 - [Ahmet Sevli](https://github.com/Ahmet-Sevli)
-
-## 📄 Lisans
-
-Bu proje MIT Lisansı ile lisanslanmıştır. Detaylar için [LICENSE](LICENSE) dosyasına bakınız.
